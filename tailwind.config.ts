@@ -57,6 +57,11 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        eco: {
+          green: "hsl(142 76% 36%)",
+          light: "hsl(142 30% 85%)",
+          dark: "hsl(145 25% 15%)",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
