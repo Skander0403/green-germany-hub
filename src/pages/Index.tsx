@@ -5,6 +5,9 @@ import { WasteTracker } from "@/components/WasteTracker";
 import { CO2Calculator } from "@/components/CO2Calculator";
 import { StatsChart } from "@/components/StatsChart";
 import { Leaderboard } from "@/components/Leaderboard";
+import { RewardsSection } from "@/components/RewardsSection";
+import { CommunitySection } from "@/components/CommunitySection";
+import { AboutCO2Section } from "@/components/AboutCO2Section";
 import heroImage from "@/assets/hero-eco.jpg";
 
 const Index = () => {
@@ -62,7 +65,10 @@ const Index = () => {
       <section id="features" className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8 mb-16">
-            <Card className="p-8 text-center hover:shadow-xl transition-all duration-300">
+            <Card 
+              className="p-8 text-center hover:shadow-xl transition-all duration-300 cursor-pointer hover:-translate-y-1"
+              onClick={() => scrollToSection('co2-info')}
+            >
               <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                 <TrendingUp className="w-8 h-8 text-primary" />
               </div>
@@ -72,7 +78,10 @@ const Index = () => {
               </p>
             </Card>
 
-            <Card className="p-8 text-center hover:shadow-xl transition-all duration-300">
+            <Card 
+              className="p-8 text-center hover:shadow-xl transition-all duration-300 cursor-pointer hover:-translate-y-1"
+              onClick={() => scrollToSection('rewards')}
+            >
               <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-accent/10 flex items-center justify-center">
                 <Gift className="w-8 h-8 text-accent" />
               </div>
@@ -82,7 +91,10 @@ const Index = () => {
               </p>
             </Card>
 
-            <Card className="p-8 text-center hover:shadow-xl transition-all duration-300">
+            <Card 
+              className="p-8 text-center hover:shadow-xl transition-all duration-300 cursor-pointer hover:-translate-y-1"
+              onClick={() => scrollToSection('community')}
+            >
               <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                 <Users className="w-8 h-8 text-primary" />
               </div>
@@ -95,8 +107,11 @@ const Index = () => {
         </div>
       </section>
 
+      {/* About CO2 Section */}
+      <AboutCO2Section />
+
       {/* CO2 Calculator Section */}
-      <section className="py-16 px-4 bg-muted/30">
+      <section className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">CO₂-Steuer Rechner</h2>
@@ -107,6 +122,9 @@ const Index = () => {
           <CO2Calculator />
         </div>
       </section>
+
+      {/* Rewards Section */}
+      <RewardsSection />
 
       {/* Waste Tracker Section */}
       <section id="waste-tracker" className="py-16 px-4">
@@ -121,9 +139,18 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Community Section */}
+      <CommunitySection />
+
       {/* Statistics Section */}
       <section className="py-16 px-4 bg-muted/30">
         <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">Ihre Fortschritte & Bestenliste</h2>
+            <p className="text-xl text-muted-foreground">
+              Verfolgen Sie Ihre Entwicklung und vergleichen Sie sich mit anderen
+            </p>
+          </div>
           <div className="grid lg:grid-cols-2 gap-8">
             <StatsChart />
             <Leaderboard />
