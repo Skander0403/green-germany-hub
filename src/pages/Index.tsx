@@ -8,6 +8,13 @@ import { Leaderboard } from "@/components/Leaderboard";
 import heroImage from "@/assets/hero-eco.jpg";
 
 const Index = () => {
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
@@ -33,10 +40,18 @@ const Index = () => {
           </p>
           
           <div className="flex gap-4 justify-center flex-wrap">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg">
+            <Button 
+              size="lg" 
+              className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg"
+              onClick={() => scrollToSection('waste-tracker')}
+            >
               Jetzt starten
             </Button>
-            <Button size="lg" variant="outline">
+            <Button 
+              size="lg" 
+              variant="outline"
+              onClick={() => scrollToSection('features')}
+            >
               Mehr erfahren
             </Button>
           </div>
@@ -44,7 +59,7 @@ const Index = () => {
       </section>
 
       {/* Features Section */}
-      <section className="py-16 px-4">
+      <section id="features" className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8 mb-16">
             <Card className="p-8 text-center hover:shadow-xl transition-all duration-300">
@@ -94,7 +109,7 @@ const Index = () => {
       </section>
 
       {/* Waste Tracker Section */}
-      <section className="py-16 px-4">
+      <section id="waste-tracker" className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Müll-Tracker</h2>
