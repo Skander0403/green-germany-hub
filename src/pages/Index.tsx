@@ -8,6 +8,7 @@ import { Leaderboard } from "@/components/Leaderboard";
 import { RewardsSection } from "@/components/RewardsSection";
 import { CommunitySection } from "@/components/CommunitySection";
 import { AboutCO2Section } from "@/components/AboutCO2Section";
+import { AboutUsSection } from "@/components/AboutUsSection";
 import heroImage from "@/assets/hero-eco.jpg";
 
 const Index = () => {
@@ -35,7 +36,7 @@ const Index = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            EcoTracker Deutschland
+            ÖkoTracker Deutschland
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl mx-auto">
@@ -64,10 +65,10 @@ const Index = () => {
       {/* Features Section */}
       <section id="features" className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
             <Card 
               className="p-8 text-center hover:shadow-xl transition-all duration-300 cursor-pointer hover:-translate-y-1"
-              onClick={() => scrollToSection('co2-info')}
+              onClick={() => scrollToSection('co2-calculator')}
             >
               <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                 <TrendingUp className="w-8 h-8 text-primary" />
@@ -75,6 +76,19 @@ const Index = () => {
               <h3 className="text-xl font-bold mb-3">CO₂ Tracking</h3>
               <p className="text-muted-foreground">
                 Berechnen Sie Ihre monatliche CO₂-Belastung und optimieren Sie Ihren ökologischen Fußabdruck
+              </p>
+            </Card>
+
+            <Card 
+              className="p-8 text-center hover:shadow-xl transition-all duration-300 cursor-pointer hover:-translate-y-1"
+              onClick={() => scrollToSection('waste-tracker')}
+            >
+              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center">
+                <Leaf className="w-8 h-8 text-primary" />
+              </div>
+              <h3 className="text-xl font-bold mb-3">Müll Tracker</h3>
+              <p className="text-muted-foreground">
+                Scannen Sie QR-Codes, dokumentieren Sie Ihr Recycling und sammeln Sie wertvolle Punkte
               </p>
             </Card>
 
@@ -111,7 +125,7 @@ const Index = () => {
       <AboutCO2Section />
 
       {/* CO2 Calculator Section */}
-      <section className="py-16 px-4">
+      <section id="co2-calculator" className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">CO₂-Steuer Rechner</h2>
@@ -139,6 +153,9 @@ const Index = () => {
         </div>
       </section>
 
+      {/* About Us Section */}
+      <AboutUsSection />
+
       {/* Community Section */}
       <CommunitySection />
 
@@ -163,7 +180,7 @@ const Index = () => {
         <div className="max-w-7xl mx-auto text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Leaf className="w-6 h-6 text-primary" />
-            <span className="text-2xl font-bold text-primary">EcoTracker</span>
+            <span className="text-2xl font-bold text-primary">ÖkoTracker</span>
           </div>
           <p className="text-muted-foreground">
             Gemeinsam für eine nachhaltige Zukunft in Deutschland

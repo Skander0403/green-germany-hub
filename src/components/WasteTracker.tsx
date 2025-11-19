@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Plus, Minus, Trash2, Recycle, Wine, FileText } from "lucide-react";
+import { Plus, Minus, Trash2, Recycle, Wine, FileText, QrCode, Camera } from "lucide-react";
 import { useState } from "react";
 
 interface WasteCategory {
@@ -32,6 +32,27 @@ export const WasteTracker = () => {
 
   return (
     <div className="space-y-6">
+      <Card className="p-6 bg-primary/5 border-primary/20">
+        <div className="flex items-start gap-4">
+          <div className="flex gap-3">
+            <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <QrCode className="w-6 h-6 text-primary" />
+            </div>
+            <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <Camera className="w-6 h-6 text-primary" />
+            </div>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold mb-2">So funktioniert's</h3>
+            <p className="text-muted-foreground text-sm leading-relaxed">
+              <strong>1. QR-Code scannen:</strong> Scannen Sie den QR-Code am Recycling-Container<br />
+              <strong>2. Foto machen:</strong> Machen Sie ein Foto Ihres recycelten Mülls<br />
+              <strong>3. Punkte sammeln:</strong> Erhalten Sie automatisch Punkte basierend auf der Menge und Art des Mülls
+            </p>
+          </div>
+        </div>
+      </Card>
+
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
         {categories.map(category => (
           <Card key={category.id} className="p-6 hover:shadow-lg transition-all duration-300">
