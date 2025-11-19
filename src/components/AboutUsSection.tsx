@@ -1,5 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Leaf, Target, Users, Heart, GraduationCap } from "lucide-react";
+import tuBerlinLogo from "@/assets/tu-berlin-logo.png";
+import htwBerlinLogo from "@/assets/htw-berlin-logo.png";
 
 export const AboutUsSection = () => {
   return (
@@ -82,7 +84,7 @@ export const AboutUsSection = () => {
                     Bachelor Elektrotechnik und Automatisierungstechnik
                   </p>
                   <div className="flex items-center gap-2 text-sm font-medium text-primary">
-                    <GraduationCap className="w-4 h-4" />
+                    <img src={tuBerlinLogo} alt="TU Berlin" className="w-5 h-5 object-contain" />
                     <span>Technische Universität Berlin</span>
                   </div>
                 </div>
@@ -100,7 +102,7 @@ export const AboutUsSection = () => {
                     Bachelor Computer Engineering
                   </p>
                   <div className="flex items-center gap-2 text-sm font-medium text-accent">
-                    <GraduationCap className="w-4 h-4" />
+                    <img src={htwBerlinLogo} alt="HTW Berlin" className="w-5 h-5 object-contain" />
                     <span>Hochschule für Technik und Wirtschaft Berlin</span>
                   </div>
                 </div>
