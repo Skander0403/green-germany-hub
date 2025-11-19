@@ -153,9 +153,6 @@ const Index = () => {
         </div>
       </section>
 
-      {/* About Us Section */}
-      <AboutUsSection />
-
       {/* Community Section */}
       <CommunitySection />
 
@@ -174,6 +171,9 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* About Us Section */}
+      <AboutUsSection />
 
       {/* Footer */}
       <footer className="py-12 px-4 bg-primary/5 mt-16">

@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { Leaf, Target, Users, Heart } from "lucide-react";
+import { Leaf, Target, Users, Heart, GraduationCap } from "lucide-react";
 
 export const AboutUsSection = () => {
   return (
@@ -67,6 +67,47 @@ export const AboutUsSection = () => {
             </div>
           </div>
         </Card>
+
+        <div className="mt-12">
+          <h3 className="text-3xl font-bold text-center mb-8">Unser Team</h3>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="p-6 hover:shadow-lg transition-shadow">
+              <div className="flex items-start gap-4">
+                <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center flex-shrink-0">
+                  <GraduationCap className="w-8 h-8 text-primary-foreground" />
+                </div>
+                <div className="flex-1">
+                  <h4 className="text-xl font-bold mb-2">Skander Rezgui</h4>
+                  <p className="text-muted-foreground mb-3">
+                    Bachelor Elektrotechnik und Automatisierungstechnik
+                  </p>
+                  <div className="flex items-center gap-2 text-sm font-medium text-primary">
+                    <GraduationCap className="w-4 h-4" />
+                    <span>Technische Universität Berlin</span>
+                  </div>
+                </div>
+              </div>
+            </Card>
+
+            <Card className="p-6 hover:shadow-lg transition-shadow">
+              <div className="flex items-start gap-4">
+                <div className="w-16 h-16 rounded-full bg-gradient-to-br from-accent to-accent/80 flex items-center justify-center flex-shrink-0">
+                  <GraduationCap className="w-8 h-8 text-primary-foreground" />
+                </div>
+                <div className="flex-1">
+                  <h4 className="text-xl font-bold mb-2">Keanu Han</h4>
+                  <p className="text-muted-foreground mb-3">
+                    Bachelor Computer Engineering
+                  </p>
+                  <div className="flex items-center gap-2 text-sm font-medium text-accent">
+                    <GraduationCap className="w-4 h-4" />
+                    <span>Hochschule für Technik und Wirtschaft Berlin</span>
+                  </div>
+                </div>
+              </div>
+            </Card>
+          </div>
+        </div>
       </div>
     </section>
   );
